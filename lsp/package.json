@@ -420,14 +420,14 @@
         "@vscode/test-cli": "^0.0.10",
         "@vscode/test-electron": "^3.1.0",
         "@vscode/vsce": "^2.9.2",
-        "esbuild": "^0.28.1",
+        "esbuild": "^0.28.2",
         "npm-run-all": "^4.1.5",
         "typescript": "^4.4.3"
     },
     "dependencies": {
         "@vscode/python-environments": "^1.0.0",
         "@vscode/python-extension": "^1.0.5",
-        "serialize-javascript": "^7.0.5",
+        "serialize-javascript": "^7.0.6",
         "underscore": "^1.13.8",
         "vsce": "^2.15.0",
         "vscode-languageclient": "9.0.1"
